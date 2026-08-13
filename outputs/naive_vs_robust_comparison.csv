@@ -1,0 +1,3 @@
+label,true_violation_steps,worst_breach_WHP,worst_breach_FLP,worst_breach_BHP,avg_oil_rate,final_choke_pct,total_candidates_rejected,steps_extrapolating
+Naive (margin=0),0,0.0,0.0,0.0,147.79018692745618,60.0,0,0
+Robust (uncertainty-aware back-off),0,0.0,0.0,0.0,147.79018692745618,60.0,0,0
